@@ -1,0 +1,25 @@
+{
+  "name": "sumovedit",
+  "displayName": "SUMOvEdit",
+  "description": "This extension offers syntax highlighting and automatic parenthesis closing for SUMO .kif files",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.107.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [{
+      "id": "kif",
+      "aliases": ["SUO-KIF", "kif"],
+      "extensions": [".kif"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "kif",
+      "scopeName": "source.kif",
+      "path": "./syntaxes/kif.tmLanguage.json"
+    }]
+  }
+}
